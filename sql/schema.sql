@@ -1,0 +1,1 @@
+-- Smart Feedback Platform schema
